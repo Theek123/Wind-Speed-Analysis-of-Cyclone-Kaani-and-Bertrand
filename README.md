@@ -190,6 +190,7 @@ Overall, the project demonstrates the value of combining open-source geospatial 
 
 **Author:**  
 Theekshana Pathirana
+---
 BSc (Hons) Geographical Information Science
 
 
