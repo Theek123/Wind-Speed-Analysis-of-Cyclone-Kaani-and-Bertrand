@@ -87,9 +87,9 @@ Wind speed was calculated using the horizontal wind components:
 
 **Wind Speed:**
 
-\[
-V = \sqrt{U^2+V^2}
-\]
+$$
+V = \sqrt{U^2 + V^2}
+$$
 
 Where:
 
