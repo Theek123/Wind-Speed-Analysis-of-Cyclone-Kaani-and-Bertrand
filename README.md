@@ -123,6 +123,7 @@ Reported cyclone centre positions and meteorological classifications were incorp
 
 ## 1. Regional Wind Circulation – Indian Ocean
 
+![Regional Wind Circulation](Cyclones.png)
 *Regional distribution of 10-metre wind speed and atmospheric circulation across the Indian Ocean, highlighting the deep depression near the equatorial region and Cyclone Bertrand in the Southern Hemisphere.*
 
 **Spatial Observations:**
@@ -134,6 +135,7 @@ Reported cyclone centre positions and meteorological classifications were incorp
 
 ## 2. Detailed Wind Field Analysis – Cyclone Bertrand
 
+![Cyclone Bertrand Wind Field](Cyclone_Bertrand.png)
 *Detailed visualization of 10-metre wind speed and circulation patterns associated with Cyclone Bertrand.*
 
 **Spatial Observations:**
